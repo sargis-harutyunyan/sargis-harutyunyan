@@ -1,6 +1,10 @@
-<h1 align="center">Hi, I'm Sargis Harutyunyan ðŸ‘‹</h1>
-<p align="center"><strong>Senior Backend Engineer | Former CTO | Fintech & iGaming</strong></p>
-<p align="center">ðŸ“ Armenia Â· Open to Remote Opportunities</p>
+<h1 align="center">Hi, I'm Sargis Harutyunyan 👋</h1>
+<p align="center">
+  <strong>Senior Backend Engineer | Former CTO | Fintech &amp; iGaming</strong>
+</p>
+<p align="center">
+  📍 Armenia &middot; Open to Remote Opportunities
+</p>
 <p align="center">
   <a href="https://www.linkedin.com/in/sargis-harutyunyan/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:sargis1911@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>

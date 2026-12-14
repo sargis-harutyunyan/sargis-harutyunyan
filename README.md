@@ -85,8 +85,8 @@ Currently open to Senior Backend Engineer and technical leadership opportunities
 | Company | Position | Period |
 | --- | --- | --- |
 | Kiss Gaming (BetConstruct) | Chief Technology Officer | 2026 |
-| BetConstruct | Software Engineer | 2023-2026 |
-| Roaming Audit | Software Engineer | 2017-2023 |
+| BetConstruct | Senior Software Engineer | 2023-2026 |
+| Roaming Audit | Senior Software Engineer | 2017-2023 |
 | IT Bridgers | Web Developer | 2016-2017 |
 
 ## Featured Projects

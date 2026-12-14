@@ -138,7 +138,6 @@ Bachelor's Degree in Radiophysics
 
 - **LinkedIn:** [Sargis Harutyunyan](https://www.linkedin.com/in/sargis-harutyunyan/)
 - **Email:** [sargis1911@gmail.com](mailto:sargis1911@gmail.com)
-- **GitHub:** [sargis-harutyunyan](https://github.com/sargis-harutyunyan)
 
 ---
 
